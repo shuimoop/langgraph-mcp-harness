@@ -1,5 +1,7 @@
 # langgraph-mcp-harness
 
+[![CI](https://github.com/shuimoop/langgraph-mcp-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/shuimoop/langgraph-mcp-harness/actions/workflows/ci.yml)
+
 A reliability-first multi-agent runtime harness for **`LangGraph` + `deepagents` + official `MCP` 2.x Python SDK**, designed to make delegated tool-using agents predictable under real tool faults, tight token SLAs, and mid-run process crashes.
 
 Evaluated end-to-end on the frozen HotpotQA Distractor held-out split (`test_120`, 120 questions) with local `Qwen3-8B` across **1,020 real executions** (**960** 2×2 ablation runs + **60** two-stage crash-resume runs).
